@@ -1,0 +1,7 @@
+{
+  "name": "Copy of RF Car Oficina & Marketplace",
+  "description": "Uma plataforma completa para diagnóstico automotivo, serviços de mecânica e marketplace de veículos com sistema de sorteios e campanhas de bónus de 20.000 Kz.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
